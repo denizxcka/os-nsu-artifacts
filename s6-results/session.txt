@@ -272,4 +272,34 @@ none on /run/credentials/systemd-resolved.service type tmpfs (ro,nosuid,nodev,no
 ]666;vte.shell.postexec=0\]7;file://denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA/home/denizxcka/os-nsu-2026/seminar-6/seminar6-filesystems\]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA:~/os-nsu-2026/seminar-6/seminar6-filesystems\]666;vte.shell.precmd!\[?2004h]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA: ~/os-nsu-2026/seminar-6/seminar6-filesystems[01;32mdenizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA[00m:[01;34m~/os-nsu-2026/seminar-6/seminar6-filesystems[00m$ df -T / /proc /dev | tee-[K -a [7m"$S6_RESULTS/task2-mounts.txt"[27m"$S6_RESULTS/task2-mounts.txt"
 [?2004l]133;C\]666;vte.shell.preexec!\Filesystem     Type     1K-blocks     Used Available Use% Mounted on
 /dev/nvme0n1p5 ext4     205314024 18000896 176810984  10% /
-proc           proc             0 
+proc           proc             0        0         0    - /proc
+devtmpfs       devtmpfs      4096        0      4096   0% /dev
+]666;vte.shell.postexec=0\]7;file://denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA/home/denizxcka/os-nsu-2026/seminar-6/seminar6-filesystems\]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA:~/os-nsu-2026/seminar-6/seminar6-filesystems\]666;vte.shell.precmd!\[?2004h]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA: ~/os-nsu-2026/seminar-6/seminar6-filesystems[01;32mdenizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA[00m:[01;34m~/os-nsu-2026/seminar-6/seminar6-filesystems[00m$ namei -l /etc/passwd | tee -a [7m"$S6_RESULTS/task2-mounts.txt"[27m [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C"$S6_RESULTS/task2-mounts.txt" [A
+[?2004l]133;C\]666;vte.shell.preexec!\f: /etc/passwd
+drwxr-xr-x root root /
+drwxr-xr-x root root etc
+-rw-r--r-- root root passwd
+]666;vte.shell.postexec=0\]7;file://denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA/home/denizxcka/os-nsu-2026/seminar-6/seminar6-filesystems\]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA:~/os-nsu-2026/seminar-6/seminar6-filesystems\]666;vte.shell.precmd!\[?2004h]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA: ~/os-nsu-2026/seminar-6/seminar6-filesystems[01;32mdenizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA[00m:[01;34m~/os-nsu-2026/seminar-6/seminar6-filesystems[00m$ namei -;[Kl ""$"H"O"M"E"[C | tee -a [7m"$S6_RESULTS/task2-mounts.txt"[27m"$S6_RESULTS/task2-mounts.txt"
+[?2004l]133;C\]666;vte.shell.preexec!\f: /home/denizxcka
+drwxr-xr-x root      root      /
+drwxr-xr-x root      root      home
+drwxr-x--- denizxcka denizxcka denizxcka
+]666;vte.shell.postexec=0\]7;file://denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA/home/denizxcka/os-nsu-2026/seminar-6/seminar6-filesystems\]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA:~/os-nsu-2026/seminar-6/seminar6-filesystems\]666;vte.shell.precmd!\[?2004h]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA: ~/os-nsu-2026/seminar-6/seminar6-filesystems[01;32mdenizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA[00m:[01;34m~/os-nsu-2026/seminar-6/seminar6-filesystems[00m$ ./save.sh
+[?2004l]133;C\]666;vte.shell.preexec!\[main e57700f] Backup results: 14-12-2026 19:56:49
+ 2 files changed, 280 insertions(+), 1 deletion(-)
+ create mode 100644 s6-results/task2-mounts.txt
+Enumerating objects: 8, done.
+Counting objects:  12% (1/8)Counting objects:  25% (2/8)Counting objects:  37% (3/8)Counting objects:  50% (4/8)Counting objects:  62% (5/8)Counting objects:  75% (6/8)Counting objects:  87% (7/8)Counting objects: 100% (8/8)Counting objects: 100% (8/8), done.
+Delta compression using up to 12 threads
+Compressing objects:  20% (1/5)Compressing objects:  40% (2/5)Compressing objects:  60% (3/5)Compressing objects:  80% (4/5)Compressing objects: 100% (5/5)Compressing objects: 100% (5/5), done.
+Writing objects:  20% (1/5)Writing objects:  40% (2/5)Writing objects:  60% (3/5)Writing objects:  80% (4/5)Writing objects: 100% (5/5)Writing objects: 100% (5/5), 6.76 KiB | 2.25 MiB/s, done.
+Total 5 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas:   0% (0/1)[Kremote: Resolving deltas: 100% (1/1)[Kremote: Resolving deltas: 100% (1/1), completed with 1 local object.[K
+To https://github.com/denizxcka/os-nsu-artifacts.git
+   c947993..e57700f  main -> main
+branch 'main' set up to track 'origin/main'.
+[OK] Файлы сохранены локально (/home/denizxcka/seminar6-backup) и отправлены на GitHub.
+]666;vte.shell.postexec=0\]7;file://denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA/home/denizxcka/os-nsu-2026/seminar-6/seminar6-filesystems\]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA:~/os-nsu-2026/seminar-6/seminar6-filesystems\]666;vte.shell.precmd!\[?2004h]0;denizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA: ~/os-nsu-2026/seminar-6/seminar6-filesystems[01;32mdenizxcka@denizxcka-ASUS-Vivobook-15-X1504VAP-X1504VA[00m:[01;34m~/os-nsu-2026/seminar-6/seminar6-filesystems[00m$ exit
+[?2004l]133;C\]666;vte.shell.preexec!\exit
+
+Script done on 2026-12-14 20:08:23+07:00 [COMMAND_EXIT_CODE="0"]
