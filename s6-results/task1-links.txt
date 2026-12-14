@@ -1,0 +1,51 @@
+=== 1. ORIGINAL FILE ===
+7095131 -rw-rw-r-- 1 denizxcka denizxcka 18 Dec 14 19:20 original.txt
+  File: original.txt
+  Size: 18        	Blocks: 8          IO Block: 4096   regular file
+Device: 259,5	Inode: 7095131     Links: 1
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/denizxcka)   Gid: ( 1000/denizxcka)
+Access: 2026-12-14 19:20:27.135893117 +0700
+Modify: 2026-12-14 19:20:27.074893877 +0700
+Change: 2026-12-14 19:20:27.074893877 +0700
+ Birth: 2026-12-14 19:20:27.074893877 +0700
+
+=== 2. COPY (cp) ===
+7095475 -rw-rw-r-- 1 denizxcka denizxcka 18 Dec 14 19:24 copy.txt
+7095131 -rw-rw-r-- 1 denizxcka denizxcka 36 Dec 14 19:25 original.txt
+Hello, filesystem
+Modified original
+Hello, filesystem
+7095475 -rw-rw-r-- 1 denizxcka denizxcka 18 Dec 14 19:24 copy.txt
+7095131 -rw-rw-r-- 1 denizxcka denizxcka 36 Dec 14 19:25 original.txt
+Hello, filesystem
+7095475 -rw-rw-r-- 1 denizxcka denizxcka 18 Dec 14 19:24 copy.txt
+7095131 -rw-rw-r-- 1 denizxcka denizxcka 36 Dec 14 19:25 original.txt
+Hello, filesystem
+Modified original
+
+=== 3. HARD LINK (ln) ===
+7095131 -rw-rw-r-- 2 denizxcka denizxcka 36 Dec 14 19:25 hard.txt
+7095131 -rw-rw-r-- 2 denizxcka denizxcka 36 Dec 14 19:25 original.txt
+  File: original.txt
+  Size: 36        	Blocks: 8          IO Block: 4096   regular file
+Device: 259,5	Inode: 7095131     Links: 2
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/denizxcka)   Gid: ( 1000/denizxcka)
+Access: 2026-12-14 19:25:06.543462180 +0700
+Modify: 2026-12-14 19:25:06.474463016 +0700
+Change: 2026-12-14 19:28:07.597268122 +0700
+ Birth: 2026-12-14 19:20:27.074893877 +0700
+--- after editing hard.txt and removing original.txt --- 
+7095131 -rw-rw-r-- 1 denizxcka denizxcka 62 Dec 14 19:30 hard.txt
+Hello, filesystem
+Modified original
+Changed through hard link
+
+=== 4. SYMBOLIC LINK (ln -s) ===
+7095131 -rw-rw-r-- 1 denizxcka denizxcka 62 Dec 14 19:30 hard.txt
+7095286 -rw-rw-r-- 1 denizxcka denizxcka 12 Dec 14 19:33 original.txt
+7095539 lrwxrwxrwx 1 denizxcka denizxcka 12 Dec 14 19:33 symbolic.txt -> original.txt
+lrwxrwxrwx 1 denizxcka denizxcka 12 Dec 14 19:33 symbolic.txt -> original.txt
+original.txt
+--- After removing target original.txt ---
+lrwxrwxrwx 1 denizxcka denizxcka 12 Dec 14 19:33 symbolic.txt -> original.txt
+cat: symbolic.txt: No such file or directory
