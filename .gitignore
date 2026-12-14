@@ -1,0 +1,4 @@
+*.img
+*.bin
+*.tar.gz
+*.o
